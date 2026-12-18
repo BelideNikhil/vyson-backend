@@ -5,7 +5,9 @@
   "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "dev": "nodemon index.js"
+    "dev": "nodemon index.js",
+    "test:get": "k6 run loadTests/get-test.js",
+    "test:post": "k6 run loadTests/post-test.js"
   },
   "keywords": [],
   "author": "",
